@@ -1,0 +1,211 @@
+[18-Dec-2025 09:47:30 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:47:30 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:19 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:19 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:19 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:19 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:39 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:39 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:48:39 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:48:39 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:20
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(20): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:49:53 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:49:53 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:49:53 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:49:53 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:20
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(20): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:49:56 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:49:56 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:49:56 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:49:56 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:20
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(20): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:50:11 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:50:11 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:50:11 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 19
+[18-Dec-2025 09:50:11 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:19
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(19): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 19
+[18-Dec-2025 09:50:20 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:50:20 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:50:20 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:50:20 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:20
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(20): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 20
+[18-Dec-2025 09:51:22 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:51:22 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:51:22 Asia/Bangkok] PHP Warning:  Array to string conversion in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 19
+[18-Dec-2025 09:51:22 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 21
+[18-Dec-2025 09:51:22 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:21
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(21): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 21
+[18-Dec-2025 09:51:58 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:51:58 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:51:58 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:51:58 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:23
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(23): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:52:10 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:52:10 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:52:10 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:52:10 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:23
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(23): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:52:19 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:52:19 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:52:19 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:52:19 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:23
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(23): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 23
+[18-Dec-2025 09:53:22 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:53:22 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:53:22 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 18
+[18-Dec-2025 09:53:22 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:18
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(18): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 18
+[18-Dec-2025 09:53:26 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:53:26 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete/../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 2
+[18-Dec-2025 09:53:26 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 18
+[18-Dec-2025 09:53:26 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php:18
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php(18): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\member\delete\delete.php on line 18
+[18-Dec-2025 09:54:10 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:54:16 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:54:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:54:26 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:54:52 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:55:49 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:56:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:57:06 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:57:10 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 09:58:23 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 10:14:06 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 10:14:16 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 10:14:18 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[18-Dec-2025 10:14:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:31:58 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:50:44 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:55:39 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:56:58 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:57:22 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 08:58:54 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 09:25:35 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 10:55:12 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 10:57:28 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 10:59:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:14:53 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:14:55 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:15:25 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:19:36 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:20:38 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:21:16 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:21:40 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:24:09 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:24:17 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:25:23 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:25:28 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:25:37 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:30:49 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:33:12 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[19-Dec-2025 14:34:15 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 09:12:22 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 14:43:15 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 14:47:24 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 15:58:22 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 16:20:44 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[22-Dec-2025 16:21:52 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[23-Dec-2025 08:31:57 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[23-Dec-2025 09:23:48 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[23-Dec-2025 09:26:33 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:28:51 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:30:23 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:31:19 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:35:19 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:35:22 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 15:38:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:02:25 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:02:27 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:16:49 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:19:38 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:20:58 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:21:40 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[24-Dec-2025 16:22:33 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:07:41 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:08:32 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:11:25 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:23:15 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:24:07 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:29:01 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 09:29:11 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 10:03:16 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 10:28:21 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 10:29:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 15:13:10 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:05:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:06:26 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:06:33 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:14:33 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:14:38 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:14:42 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[29-Dec-2025 09:40:55 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[29-Dec-2025 15:09:15 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[29-Dec-2025 15:09:17 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[29-Dec-2025 15:49:29 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:21 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:25 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:28 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:33 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 08:48:37 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[05-Jan-2026 15:34:45 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[05-Jan-2026 16:07:44 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[05-Jan-2026 16:08:01 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[05-Jan-2026 16:08:24 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[05-Jan-2026 16:13:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[06-Jan-2026 11:28:17 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[06-Jan-2026 11:28:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[08-Jan-2026 13:32:03 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 09:10:44 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:48:18 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:49:29 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:49:40 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:50:13 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:50:43 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:52:04 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:57:42 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:58:07 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 08:58:16 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[13-Jan-2026 09:30:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[15-Jan-2026 09:00:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[09-Mar-2026 14:21:20 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php on line 2
+[09-Mar-2026 14:21:20 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php on line 2
+[09-Mar-2026 14:21:20 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php on line 65
+[09-Mar-2026 14:21:20 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php on line 65
+[09-Mar-2026 14:21:20 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php:66
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\member\delete\delete.php on line 66

@@ -1,0 +1,3 @@
+[05-Mar-2026 10:07:49 Asia/Bangkok] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\logout.php on line 9
+[05-Mar-2026 10:08:02 Asia/Bangkok] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\logout.php on line 9
+[05-Mar-2026 16:06:21 Asia/Bangkok] PHP Notice:  session_start(): ps_files_cleanup_dir: opendir(C:\Windows\temp) failed: No error (0) in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\logout.php on line 23

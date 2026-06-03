@@ -1,0 +1,289 @@
+[12-Dec-2025 15:35:35 Asia/Bangkok] PHP Warning:  include(conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:35:35 Asia/Bangkok] PHP Warning:  include(): Failed opening 'conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:35:35 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:35:35 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:36:18 Asia/Bangkok] PHP Warning:  include(conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:36:18 Asia/Bangkok] PHP Warning:  include(): Failed opening 'conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:36:18 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:36:18 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:36:21 Asia/Bangkok] PHP Warning:  include(conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:36:21 Asia/Bangkok] PHP Warning:  include(): Failed opening 'conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:36:21 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:36:21 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:37:10 Asia/Bangkok] PHP Warning:  include(../../../conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:37:10 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:37:10 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 18
+[12-Dec-2025 15:37:10 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 18
+[12-Dec-2025 15:37:12 Asia/Bangkok] PHP Warning:  include(../../../conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:37:12 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:37:12 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 18
+[12-Dec-2025 15:37:12 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 18
+[12-Dec-2025 15:41:02 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:02 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:03 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:41:03 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:41:06 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:06 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:06 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:41:06 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:41:51 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:51 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:41:51 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:41:51 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:46:26 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:46:26 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:46:26 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:46:26 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:46:29 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:46:29 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:46:29 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:46:29 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:47:28 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:47:28 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 15:47:28 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:47:28 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 19
+[12-Dec-2025 15:48:44 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:48:44 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:48:44 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 33
+[12-Dec-2025 15:48:44 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:33
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 33
+[12-Dec-2025 15:50:08 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:50:08 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:50:08 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:50:08 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:32
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(32): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:52:17 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:52:17 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:52:17 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:52:17 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:32
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(32): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:54:59 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:54:59 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:54:59 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:54:59 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:32
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(32): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 32
+[12-Dec-2025 15:57:56 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:57:56 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:57:56 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 15:57:59 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:57:59 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:57:59 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 15:58:44 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:58:44 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 15:58:44 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:01:01 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:01 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:01 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:01:19 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:19 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:19 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:01:21 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:21 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:01:21 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:02:55 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:02:55 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:02:55 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:04:26 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:26 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:26 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:04:38 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:38 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:38 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 38
+[12-Dec-2025 16:04:38 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:38
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(38): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 38
+[12-Dec-2025 16:04:40 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:40 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:04:40 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 38
+[12-Dec-2025 16:04:40 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:38
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(38): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 38
+[12-Dec-2025 16:06:23 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:06:23 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:06:23 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:10:32 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:10:32 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:10:32 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:11:24 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:11:24 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:11:24 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:11:26 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:11:26 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:11:26 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:12:04 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:04 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:04 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:12:07 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:07 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:07 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:12:51 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:51 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:12:51 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 35
+[12-Dec-2025 16:12:51 Asia/Bangkok] PHP Fatal error:  Uncaught TypeError: sqlsrv_prepare(): Argument #1 ($conn) must be of type resource, null given in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php:35
+Stack trace:
+#0 C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php(35): sqlsrv_prepare()
+#1 {main}
+  thrown in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 35
+[12-Dec-2025 16:13:21 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:13:21 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:13:21 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:17:04 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:17:04 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:17:04 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:18:24 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:18:24 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:18:24 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:18:53 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:18:53 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:18:53 Asia/Bangkok] PHP Warning:  Undefined variable $conn_officer in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:21:26 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:21:26 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:21:26 Asia/Bangkok] PHP Warning:  Undefined variable $conn_officer in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:25:34 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:25:34 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:25:34 Asia/Bangkok] PHP Warning:  Undefined variable $conn_officer in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:26:17 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:26:17 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 2
+[12-Dec-2025 16:26:17 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 5
+[12-Dec-2025 16:28:45 Asia/Bangkok] PHP Warning:  include(../conection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:28:45 Asia/Bangkok] PHP Warning:  include(): Failed opening '../conection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:28:45 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 6
+[12-Dec-2025 16:29:41 Asia/Bangkok] PHP Warning:  include(../conection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:29:41 Asia/Bangkok] PHP Warning:  include(): Failed opening '../conection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:29:41 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 6
+[12-Dec-2025 16:31:01 Asia/Bangkok] PHP Warning:  include(../conection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:01 Asia/Bangkok] PHP Warning:  include(): Failed opening '../conection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:01 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 6
+[12-Dec-2025 16:31:41 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:41 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:41 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:31:44 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:44 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:31:44 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:32:49 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:32:49 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:32:49 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:32:51 Asia/Bangkok] PHP Warning:  include(../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:32:51 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:32:51 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:33:46 Asia/Bangkok] PHP Warning:  include(./../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:33:46 Asia/Bangkok] PHP Warning:  include(): Failed opening './../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:33:46 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:34:03 Asia/Bangkok] PHP Warning:  include(./../../connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:34:03 Asia/Bangkok] PHP Warning:  include(): Failed opening './../../connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:34:03 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:35:48 Asia/Bangkok] PHP Warning:  include(../../backend\connection\conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:35:48 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../backend\connection\conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:35:48 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:35:59 Asia/Bangkok] PHP Warning:  include(././backend\connection\conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:35:59 Asia/Bangkok] PHP Warning:  include(): Failed opening '././backend\connection\conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:35:59 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:36:15 Asia/Bangkok] PHP Warning:  include(../../../backend\connection\conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:15 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../backend\connection\conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:15 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:36:27 Asia/Bangkok] PHP Warning:  include(./././backend\connection\conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:27 Asia/Bangkok] PHP Warning:  include(): Failed opening './././backend\connection\conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:27 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:36:48 Asia/Bangkok] PHP Warning:  include(../backend/connection/conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:48 Asia/Bangkok] PHP Warning:  include(): Failed opening '../backend/connection/conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:36:48 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:37:33 Asia/Bangkok] PHP Warning:  include(../../../conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:37:33 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:37:33 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:37:35 Asia/Bangkok] PHP Warning:  include(../../../conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:37:35 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:37:35 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[12-Dec-2025 16:40:12 Asia/Bangkok] PHP Warning:  include(../../../conndb.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:40:12 Asia/Bangkok] PHP Warning:  include(): Failed opening '../../../conndb.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 3
+[12-Dec-2025 16:40:12 Asia/Bangkok] PHP Warning:  Undefined variable $conn in C:\Users\Lenovo\Downloads\cremation\backend\function\user\create\createUser.php on line 7
+[15-Dec-2025 08:54:19 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[15-Dec-2025 09:08:29 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[16-Dec-2025 13:17:53 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[16-Dec-2025 13:21:46 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[16-Dec-2025 13:35:05 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[16-Dec-2025 13:35:18 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:26:25 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:26:41 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:27:29 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:30:03 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:30:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:30:50 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:31:05 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:32:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:40:17 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:43:08 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:43:13 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:46:34 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 14:48:01 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 15:09:19 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 16:16:56 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 16:24:10 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[25-Dec-2025 16:26:41 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:35:18 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:36:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:36:53 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:37:56 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:40:45 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:45:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 10:46:07 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:29:21 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:29:28 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:30:00 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:30:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:31:20 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:32:26 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:33:51 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[29-Dec-2025 11:31:12 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 08:49:01 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 08:50:22 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 10:38:58 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[14-Jan-2026 08:29:02 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[14-Jan-2026 08:29:37 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15

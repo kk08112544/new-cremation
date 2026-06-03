@@ -1,0 +1,53 @@
+[26-Dec-2025 11:06:53 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:07:23 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:07:28 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:08:59 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:09:06 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:11:11 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:11:13 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[26-Dec-2025 11:33:57 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 09:26:09 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[30-Dec-2025 09:26:11 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 08:49:35 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[12-Jan-2026 10:42:31 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[14-Jan-2026 08:28:42 Asia/Bangkok] PHP Warning:  Attempt to read property "connect_error" on resource in C:\Users\Lenovo\Downloads\cremation\backend\connection\conndb.php on line 15
+[09-Mar-2026 09:37:54 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:54 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:54 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:54 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:54 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 14
+[09-Mar-2026 09:37:56 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:56 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:56 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:56 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:56 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 14
+[09-Mar-2026 09:37:58 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:58 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:37:58 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:58 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:37:58 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 14
+[09-Mar-2026 09:38:29 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:38:29 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:38:29 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:38:29 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:38:29 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 14
+[09-Mar-2026 09:38:36 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:38:36 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/bootstrap.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 2
+[09-Mar-2026 09:38:36 Asia/Bangkok] PHP Warning:  include(C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php): Failed to open stream: No such file or directory in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:38:36 Asia/Bangkok] PHP Warning:  include(): Failed opening 'C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete/../../utils/crudHelper.php' for inclusion (include_path='.;C:\php\pear') in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 13
+[09-Mar-2026 09:38:36 Asia/Bangkok] PHP Fatal error:  Uncaught Error: Call to undefined function softDelete() in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\Users\Lenovo\Downloads\kk\cremation\backend\function\user\delete\delete.php on line 14

@@ -1,0 +1,288 @@
+
+
+
+.sidebar {
+    position: fixed;
+    top: 60px;        /* ใต้ navbar */
+    bottom: 0;        /* ยาวสุดถึงล่างจอ */
+    left: 0;
+    width: 240px;
+    background: #f8f8f8;
+    color: #fff;
+    overflow-y: auto; /* เลื่อนใน sidebar ได้ */
+}
+
+.user-info {
+    display: flex;
+    align-items: center;        /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    gap: 10px;
+    height: 50px;               /* ความสูงแถว (ปรับได้) */
+    padding: 0 12px;
+    list-style: none;
+    color: #0a0a0a;
+}
+
+.user-info img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
+.user-info span {
+    font-size: 14px;
+    line-height: 1;             /* กันตัวอักษรลอย */
+}
+
+.user-info {
+    background: #f8f8f8;
+}
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;  
+    height: auto;        
+    background: #fff;
+    overflow-y: auto;  
+    transition: transform 0.3s ease;
+}
+
+
+.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: #0a0a0a;
+    text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+    background: #34495e;
+    color: #fff;
+}
+
+
+.sidebar-collapsed {
+    transform: translateX(-100%);
+}
+
+.sidebar .menu li a.active {
+    background: #fee2e2;   
+    color: #dc2626;       
+    font-weight: 600;
+}
+
+.sidebar .menu li a.active i {
+    color: #dc2626;
+}
+
+
+
+/* ===== Content ===== */
+.main-content {
+    margin-left: 240px;
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+/* เมื่อ sidebar ถูกซ่อน */
+.main-full {
+    margin-left: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    color: #0c0b0b;
+    font-size: 22px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.navbar {
+   position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+     background-color: #F7C11F;
+    color: #0e0d0d;
+    display: flex;                 
+    align-items: center;           
+    justify-content: space-between;
+    padding: 0 20px;               
+    z-index: 1000;
+}
+
+.nav-left {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-right {
+    display: flex;        /* ⭐ */
+    align-items: center;  /* ⭐ */
+    gap: 10px;            /* ⭐ */
+    font-size: 14px;
+}
+
+.nav-right a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-right a:hover {
+    text-decoration: underline;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;              /* ระยะห่างระหว่างปุ่ม โลโก้ ข้อความ */
+    font-size: 20px;       /* ขนาดข้อความ LDD Cremation */
+    font-weight: 500;
+    
+}
+
+.nav-left img {
+    height: 45px;          /* ปรับขนาดโลโก้ */
+    width: auto;
+}
+
+.toggle-btn {
+    font-size: 18px;       /* ขนาดปุ่ม ☰ */
+    padding: 4px 6px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+
+.logout-form {
+    margin: 0;
+    padding: 0;
+}
+
+.fullname-btn{
+    background: #218838;
+    border: none;
+    color: #fff;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.logout-btn {
+    background: #e74c3c;
+    border: none;
+    color: #fff;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+}
+
+.logout-btn:active {
+    transform: scale(0.97);
+}
+
+.logout-btn:focus {
+    outline: none;
+}
+
+
+/* 
+.footer {
+    margin-top: 40px;
+    background: #F7C11F;;
+    color: #242929;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+} */
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;           /* หรือ 240px ถ้ามี sidebar */
+    right: 0;
+    height: 50px;
+    background: #f4c20d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+
+/* กันเนื้อหาถูก footer ทับ */
+body {
+    padding-bottom: 60px; /* มากกว่า footer เล็กน้อย */
+}
+
+.content {
+    padding-bottom: 60px;
+}
+
+
+
+@media (max-width: 768px) {
+    .footer {
+        left: 0;
+    }
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.footer .divider {
+    opacity: 0.6;
+}
+
+.footer span {
+    letter-spacing: 0.3px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .footer .divider {
+        display: none;
+    }
+}

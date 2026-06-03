@@ -1,0 +1,11 @@
+# ===== SERVER =====
+serverName=10.1.77.141
+dbName=Cremation
+userName=suwarakk
+passWord=08112001
+
+# ===== LOCAL =====
+#serverName=DESKTOP-FJDU22M\SQLEXPRESS
+#dbName=Cremation
+#userName=suwarakk
+#passWord=08112001
